@@ -4,7 +4,7 @@ Looking for a reliable, next-generation **Luau obfuscator** to protect your inte
 
 ---
 
-## 🔒 What Does WSFuscate2 Do?
+##  What Does WSFuscate2 Do?
 
 When you distribute scripts on platforms like Roblox, plain-text code is easily exposed to exploiters and script stealers. **WSFuscate2** transforms your readable Luau source code into a highly complex, unreadable, and tamper-proof format while maintaining 100% of its original functionality.
 
@@ -12,7 +12,7 @@ Whether you are a game developer protecting server-client remotes or a script cr
 
 ---
 
-## ⚡ How Strong Is It? (Key Security Features)
+## How Strong Is It? (Key Security Features)
 
 Unlike basic minifiers or simple variable renamers, **WSFuscate2** utilizes multi-layered **VM (Virtual Machine) obfuscation** techniques to make static and dynamic analysis practically impossible:
 
@@ -25,7 +25,7 @@ Unlike basic minifiers or simple variable renamers, **WSFuscate2** utilizes mult
 
 ---
 
-## 🚀 How to Obfuscate Your Luau Script
+##  How to Obfuscate Your Luau Script
 
 Securing your code takes less than 10 seconds with no installation required:
 
@@ -36,7 +36,7 @@ Securing your code takes less than 10 seconds with no installation required:
 
 ---
 
-## 🔍 Popular Use Cases & Keywords
+##  Popular Use Cases & Keywords
 
 Developers use **WSFuscate2** for a wide variety of security needs:
 * **Roblox Script Protection:** Prevent script leaking and unauthorized reselling.
